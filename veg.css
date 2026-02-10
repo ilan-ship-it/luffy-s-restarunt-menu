@@ -1,0 +1,17 @@
+body{
+background-image: url(vegba.jpg);
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-size: cover;
+display: inline-block;
+
+
+}
+img{
+    margin-left: 3%;
+    margin-top: 7%;
+}
+pre{
+    font-size: xx-large;
+    color: rgb(4, 4, 3);
+    display: inline-block;}

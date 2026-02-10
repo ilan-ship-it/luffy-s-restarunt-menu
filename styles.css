@@ -1,0 +1,26 @@
+body{
+background-image: url(one-piece-monkey-d-luffy.avif);
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-size: cover;
+
+
+}
+.first p{
+    font-size: 400%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.first a{
+    margin-left: 15%;
+    margin-top: 15%;
+    text-align: center;
+    font-family: cursive;
+    font-size: 300%;
+    
+}
+.first pre{
+    font-size: 210%;
+    color: rgb(2, 2, 129);
+    margin-top: 20%;
+    margin-left: 10%;
+}
